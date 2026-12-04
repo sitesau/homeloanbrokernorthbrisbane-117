@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1070,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-117",
+  "project": "mortgage-brokers-north-brisbane-checklist-b4f3b92f79c4c2f34b19c",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-157",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage brokers north brisbane checklist",
+  "intended_url": "http://mortgage-brokers-north-brisbane-checklist-b4f3b92f79c4c2f34b19c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "d83cd1e69c148db4",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-157/",
+      "anchor": "mortgage brokers north brisbane explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
